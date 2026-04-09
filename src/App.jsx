@@ -484,12 +484,104 @@ const ROADMAPS = [
     desc: "Learn everything needed to become a proficient frontend developer with modern tools.",
     topics: 45,
     phases: [
-      { name: "Internet Fundamentals", topics: ["How the internet works","HTTP & HTTPS","DNS & Domain names","Browsers & how they work","Hosting basics"] },
-      { name: "HTML", topics: ["HTML basics & syntax","Semantic HTML","Forms & validations","SEO basics","Accessibility (a11y)"] },
-      { name: "CSS", topics: ["CSS selectors & specificity","Box model","Flexbox","CSS Grid","Responsive design","Animations","CSS Variables"] },
-      { name: "JavaScript", topics: ["JS fundamentals","DOM manipulation","Fetch API / Ajax","ES6+ features","Async / Promises","Modules","TypeScript basics"] },
-      { name: "Modern Frameworks", topics: ["React.js","Vue.js","Angular","Next.js","State management","Testing (Jest, Vitest)"] },
-      { name: "Tools & DevOps", topics: ["Version control (Git)","npm / yarn / pnpm","Webpack / Vite","CI/CD pipelines","Performance optimization"] },
+      { name: "Internet Fundamentals", 
+      topics: [
+        {
+      name: "How the internet works",
+      link: "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/How_does_the_Internet_work"
+        },
+        {
+      name: "HTTP & HTTPS",
+      link: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+        },
+        {
+      name: "DNS & Domain names",
+      link: "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_domain_name"
+        },
+        {
+      name: "Browsers & how they work",
+      link: "https://web.dev/howbrowserswork/"
+        },
+        {
+      name: "Hosting basics",
+      link: "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_web_server"
+        }
+        ] },
+      { name: "HTML", 
+      topics: [
+         { name: "HTML basics & syntax", link: "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML" },
+         { name: "Semantic HTML", link: "https://developer.mozilla.org/en-US/docs/Glossary/Semantics" },
+         { name: "Forms & validations", link: "https://developer.mozilla.org/en-US/docs/Learn/Forms" },
+         { name: "SEO basics", link: "https://developers.google.com/search/docs/fundamentals/seo-starter-guide" },
+         { name: "Accessibility (a11y)", link: "https://developer.mozilla.org/en-US/docs/Learn/Accessibility" }
+        ]
+      },
+      { name: "CSS", 
+      topics: [
+        {name: "CSS selectors & specificity", link: "https://www.w3schools.com/css/css_specificity.asp" },
+        {name: "Box model", link: "https://www.w3schools.com/css/css_boxmodel.asp"},
+        {name: "Flexbox", link: "https://www.w3schools.com/css/css3_flexbox.asp"},
+        {name: "CSS Grid", link:"https://www.w3schools.com/css/css_grid.asp" },
+        {name: "Responsive design", link: "https://www.w3schools.com/html/html_responsive.asp"},
+        {name: "Animations", link:"https://www.w3schools.com/css/css3_animations.asp" },
+        {name: "CSS Variables", link: "https://www.w3schools.com/css/css3_variables.asp"}
+        ] },
+      { name: "JavaScript", 
+      topics: [
+        {name: "JS fundamentals", link: "https://developer.mozilla.org/en-US/curriculum/core/javascript-fundamentals/"},
+        {name: "DOM manipulation", link: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting"},
+        {name: "Fetch API / Ajax", link: "https://www.geeksforgeeks.org/javascript/difference-between-ajax-and-fetch-api/"},
+        {name: "ES6+ features", link: "https://dev.to/mukeshb/javascript-es6-features-a-complete-overview-15a7"},
+        {name: "Async / Promises", link: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Promises"},
+        {name: "Modules", link: "https://www.w3schools.com/js/js_modules.asp"},
+        {name: "TypeScript basics", link: "http://typescriptlang.org/docs/handbook/2/basic-types.html"}
+       ] },
+      { name: "Modern Frameworks", 
+      topics: [
+       { name: "Vue.js",
+      link: "https://vuejs.org/guide/introduction.html"
+    },
+    {
+      name: "Angular",
+      link: "https://angular.dev/tutorials/first-app"
+    },
+    {
+      name: "Next.js",
+      link: "https://nextjs.org/learn"
+    },
+    {
+      name: "State management",
+      link: "https://redux.js.org/introduction/getting-started"
+    },
+    {
+      name: "Testing (Jest, Vitest)",
+      link: "https://jestjs.io/docs/getting-started"
+    }
+      ] },
+      { name: "Tools & DevOps", 
+      topics: [
+        {
+      name: "Version control (Git)",
+      link: "https://git-scm.com/docs/gittutorial"
+    },
+    {
+      name: "npm / yarn / pnpm",
+      link: "https://docs.npmjs.com/about-npm"
+    },
+    {
+      name: "Webpack / Vite",
+      link: "https://vitejs.dev/guide/"
+    },
+    {
+      name: "CI/CD pipelines",
+      link: "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions"
+    },
+    {
+      name: "Performance optimization",
+      link: "https://web.dev/fast/"
+    }
+      ]
+       },
     ]
   },
   {
@@ -503,12 +595,159 @@ const ROADMAPS = [
     desc: "Master server-side programming, databases, APIs and cloud infrastructure.",
     topics: 50,
     phases: [
-      { name: "Internet & OS", topics: ["How the internet works","Terminal usage","OS concepts","Networking basics","SSH"] },
-      { name: "Languages", topics: ["Node.js","Python","Go","Java","Rust basics","PHP"] },
-      { name: "Databases", topics: ["Relational databases","PostgreSQL","MySQL","NoSQL concepts","MongoDB","Redis","Database design & ORMs"] },
-      { name: "APIs", topics: ["REST APIs","GraphQL","gRPC","Authentication (JWT, OAuth)","API design principles"] },
-      { name: "Infrastructure", topics: ["Docker","Kubernetes","AWS / GCP / Azure","CI/CD","Monitoring & logging","Serverless"] },
-      { name: "Security", topics: ["OWASP Top 10","HTTPS & TLS","SQL injection","Rate limiting","Security best practices"] },
+      { name: "Internet & OS", 
+      topics: [
+        {
+      name: "How the internet works",
+      link: "https://developer.mozilla.org/en-US/docs/Learn/Common_questions/How_does_the_Internet_work"
+    },
+    {
+      name: "Terminal usage",
+      link: "https://ubuntu.com/tutorials/command-line-for-beginners"
+    },
+    {
+      name: "OS concepts",
+      link: "https://www.geeksforgeeks.org/operating-systems/"
+    },
+    {
+      name: "Networking basics",
+      link: "https://www.geeksforgeeks.org/basics-computer-networking/"
+    },
+    {
+      name: "SSH",
+      link: "https://www.ssh.com/academy/ssh"
+    }
+       ] },
+      { name: "Languages", 
+      topics: [
+        {
+      name: "Node.js",
+      link: "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs"
+    },
+    {
+      name: "Python",
+      link: "https://docs.python.org/3/tutorial/index.html"
+    },
+    {
+      name: "Go",
+      link: "https://go.dev/doc/tutorial/getting-started"
+    },
+    {
+      name: "Java",
+      link: "https://docs.oracle.com/javase/tutorial/"
+    },
+    {
+      name: "Rust basics",
+      link: "https://doc.rust-lang.org/book/"
+    },
+    {
+      name: "PHP",
+      link: "https://www.php.net/manual/en/getting-started.php"
+    }
+       ] },
+      { name: "Databases", 
+      topics: [
+        {
+      name: "SQL basics",
+      link: "https://www.w3schools.com/sql/"
+    },
+    {
+      name: "PostgreSQL",
+      link: "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    {
+      name: "MongoDB",
+      link: "https://www.mongodb.com/docs/manual/tutorial/getting-started/"
+    },
+    {
+      name: "Database design",
+      link: "https://www.geeksforgeeks.org/database-normalization/"
+    },
+    {
+      name: "Indexing & optimization",
+      link: "https://use-the-index-luke.com/"
+    },
+    {
+      name: "ORM (Prisma)",
+      link: "https://www.prisma.io/docs/getting-started"
+    }
+      ] },
+      { name: "APIs", 
+      topics: [
+        {
+      name: "REST API fundamentals",
+      link: "https://developer.mozilla.org/en-US/docs/Glossary/REST"
+    },
+    {
+      name: "Express.js",
+      link: "https://expressjs.com/en/starter/installing.html"
+    },
+    {
+      name: "API design best practices",
+      link: "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design"
+    },
+    {
+      name: "Authentication (JWT)",
+      link: "https://jwt.io/introduction"
+    },
+    {
+      name: "API testing (Postman)",
+      link: "https://learning.postman.com/docs/getting-started/introduction/"
+    },
+    {
+      name: "GraphQL basics",
+      link: "https://graphql.org/learn/"
+    }
+       ] },
+      { name: "Infrastructure", 
+      topics: [
+        {
+      name: "Hosting & deployment basics",
+      link: "https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Introduction"
+    },
+    {
+      name: "Docker",
+      link: "https://docs.docker.com/get-started/"
+    },
+    {
+      name: "AWS basics",
+      link: "https://aws.amazon.com/getting-started/"
+    },
+    {
+      name: "Nginx",
+      link: "https://nginx.org/en/docs/beginners_guide.html"
+    },
+    {
+      name: "CI/CD pipelines",
+      link: "https://docs.github.com/en/actions"
+    },
+    {
+      name: "Monitoring & logging",
+      link: "https://prometheus.io/docs/introduction/overview/"
+    }] },
+      { name: "Security", 
+      topics: [
+        {
+      name: "OWASP Top 10",
+      link: "https://owasp.org/www-project-top-ten/"
+    },
+    {
+      name: "Authentication & authorization",
+      link: "https://auth0.com/docs/get-started/identity-fundamentals"
+    },
+    {
+      name: "HTTPS / SSL / TLS",
+      link: "https://www.cloudflare.com/learning/ssl/what-is-ssl/"
+    },
+    {
+      name: "Common attacks",
+      link: "https://portswigger.net/web-security"
+    },
+    {
+      name: "Secure coding practices",
+      link: "https://cheatsheetseries.owasp.org/"
+    }
+      ] },
     ]
   },
   {
@@ -522,12 +761,142 @@ const ROADMAPS = [
     desc: "Learn CI/CD, containerization, infrastructure as code and cloud operations.",
     topics: 42,
     phases: [
-      { name: "Linux & Networking", topics: ["Linux fundamentals","Shell scripting","Networking basics","TCP/IP","Firewalls & proxy"] },
-      { name: "Containers", topics: ["Docker","Docker Compose","Kubernetes","Helm","Container registries"] },
-      { name: "CI/CD", topics: ["GitHub Actions","Jenkins","GitLab CI","ArgoCD","Deployment strategies"] },
-      { name: "Infrastructure as Code", topics: ["Terraform","Ansible","Pulumi","CloudFormation","Environment management"] },
-      { name: "Cloud Platforms", topics: ["AWS fundamentals","GCP","Azure","Cost optimization","Auto-scaling"] },
-      { name: "Monitoring", topics: ["Prometheus","Grafana","ELK Stack","Alerting","SRE principles"] },
+      { name: "Linux & Networking", topics: 
+      [{name:"Linux fundamentals",
+        link: "https://www.geeksforgeeks.org/linux-unix/introduction-to-linux-operating-system/"
+      },
+      {
+      name: "Shell scripting",
+      link: "https://www.geeksforgeeks.org/linux-unix/introduction-linux-shell-shell-scripting/"
+    },
+    {
+      name: "Networking basics",
+      link: "https://www.geeksforgeeks.org/computer-networks/basics-computer-networking/"
+    },
+    {
+      name: "TCP/IP",
+      link:"https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/"
+    },
+    {
+      name: "Firewalls & proxy",
+      link: "https://www.geeksforgeeks.org/computer-networks/difference-between-firewall-and-proxy-server/"
+    }
+     ] },
+      { name: "Containers", 
+        topics: [
+          {
+            name: "Docker",
+            link:  "https://www.docker.com/"
+          },
+          {
+            name: "Docker Compose",
+            link: "https://docs.docker.com/compose/"
+          },
+          {
+            name: "Kubernetes",
+            link: "https://kubernetes.io/"
+
+          },
+          {
+            name: "Helm",
+            link: "https://helm.sh/"
+          },
+          {
+            name: "Container registries",
+            link: "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/"
+          }
+        ] },
+      { name: "CI/CD", topics: 
+        [
+          {
+            name: "GitHub Actions",
+            link: "https://github.com/features/actions"
+          },
+          {
+            name: "Jenkins",
+            Link: "https://www.jenkins.io/"
+          },
+          {
+            name: "GitLab CI",
+            link: "https://docs.gitlab.com/ci/"
+          },
+          {
+            name: "ArgoCD",
+            link: "https://argo-cd.readthedocs.io/en/stable/"
+          },
+          {
+            name: "Deployment strategies",
+            link: "https://www.geeksforgeeks.org/devops/deployment-strategies-in-aws/"
+          }
+         ] },
+      { name: "Infrastructure as Code", 
+        topics: 
+        [
+          {
+      name: "Terraform",
+      link: "https://www.terraform.io/"
+    },
+    {
+      name: "Ansible",
+      link: "https://www.ansible.com/"
+    },
+    {
+      name: "Pulumi",
+      link: "https://www.pulumi.com/"
+    },
+    {
+      name: "CloudFormation",
+      link: "https://docs.aws.amazon.com/cloudformation/"
+    },
+    {
+      name: "Environment management",
+      link: "https://www.redhat.com/en/topics/automation/what-is-environment-management"
+    }
+          ] },
+      { name: "Cloud Platforms", topics: [
+        {
+      name: "AWS fundamentals",
+      link: "https://aws.amazon.com/getting-started/"
+    },
+    {
+      name: "GCP",
+      link: "https://cloud.google.com/docs"
+    },
+    {
+      name: "Azure",
+      link: "https://learn.microsoft.com/en-us/azure/"
+    },
+    {
+      name: "Cost optimization",
+      link: "https://aws.amazon.com/aws-cost-management/"
+    },
+    {
+      name: "Auto-scaling",
+      link: "https://docs.aws.amazon.com/autoscaling/"
+    }
+        ] },
+      { name: "Monitoring", topics: [
+        {
+      name: "Prometheus",
+      link: "https://prometheus.io/docs/introduction/overview/"
+    },
+    {
+      name: "Grafana",
+      link: "https://grafana.com/docs/"
+    },
+    {
+      name: "ELK Stack",
+      link: "https://www.elastic.co/what-is/elk-stack"
+    },
+    {
+      name: "Alerting",
+      link: "https://prometheus.io/docs/alerting/latest/overview/"
+    },
+    {
+      name: "SRE principles",
+      link: "https://sre.google/sre-book/table-of-contents/"
+    }
+        ] },
     ]
   },
   {
@@ -541,11 +910,128 @@ const ROADMAPS = [
     desc: "Deep dive into React from fundamentals to advanced patterns and performance.",
     topics: 38,
     phases: [
-      { name: "Core Concepts", topics: ["JSX","Components","Props & State","Event handling","Conditional rendering","Lists & keys"] },
-      { name: "Hooks", topics: ["useState","useEffect","useContext","useReducer","useRef","useMemo & useCallback","Custom hooks"] },
-      { name: "Patterns", topics: ["Component composition","Render props","Higher-order components","Compound components","Context patterns"] },
-      { name: "Ecosystem", topics: ["React Router","Redux / Zustand","TanStack Query","React Hook Form","Testing Library"] },
-      { name: "Performance", topics: ["Code splitting","Lazy loading","Virtual DOM","Reconciliation","React.memo","Profiling"] },
+      { name: "Core Concepts", topics: [
+       {
+      name: "JSX",
+      link: "https://react.dev/learn/writing-markup-with-jsx"
+    },
+    {
+      name: "Components",
+      link: "https://react.dev/learn/your-first-component"
+    },
+    {
+      name: "Props & State",
+      link: "https://react.dev/learn/passing-props-to-a-component"
+    },
+    {
+      name: "Event handling",
+      link: "https://react.dev/learn/responding-to-events"
+    },
+    {
+      name: "Conditional rendering",
+      link: "https://react.dev/learn/conditional-rendering"
+    },
+    {
+      name: "Lists & keys",
+      link: "https://react.dev/learn/rendering-lists"
+    }
+  ]  },
+      { name: "Hooks", topics: [
+        {
+      name: "useState",
+      link: "https://react.dev/reference/react/useState"
+    },
+    {
+      name: "useEffect",
+      link: "https://react.dev/reference/react/useEffect"
+    },
+    {
+      name: "useContext",
+      link: "https://react.dev/reference/react/useContext"
+    },
+    {
+      name: "useReducer",
+      link: "https://react.dev/reference/react/useReducer"
+    },
+    {
+      name: "useRef",
+      link: "https://react.dev/reference/react/useRef"
+    },
+    {
+      name: "useMemo & useCallback",
+      link: "https://react.dev/reference/react/useMemo"
+    },
+    {
+      name: "Custom hooks",
+      link: "https://react.dev/learn/reusing-logic-with-custom-hooks"
+    }] },
+      { name: "Patterns", topics: [
+        {
+      name: "Component composition",
+      link: "https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children"
+    },
+    {
+      name: "Render props",
+      link: "https://legacy.reactjs.org/docs/render-props.html"
+    },
+    {
+      name: "Higher-order components",
+      link: "https://legacy.reactjs.org/docs/higher-order-components.html"
+    },
+    {
+      name: "Compound components",
+      link: "https://kentcdodds.com/blog/compound-components-with-react-hooks"
+    },
+    {
+      name: "Context patterns",
+      link: "https://react.dev/reference/react/useContext"
+    }] },
+      { name: "Ecosystem", topics: [
+        {
+      name: "React Router",
+      link: "https://reactrouter.com/en/main"
+    },
+    {
+      name: "Redux / Zustand",
+      link: "https://redux.js.org/"
+    },
+    {
+      name: "TanStack Query",
+      link: "https://tanstack.com/query/latest"
+    },
+    {
+      name: "React Hook Form",
+      link: "https://react-hook-form.com/"
+    },
+    {
+      name: "Testing Library",
+      link: "https://testing-library.com/docs/react-testing-library/intro/"
+    }] },
+      { name: "Performance", topics: [
+        {
+      name: "Code splitting",
+      link: "https://react.dev/reference/react/lazy"
+    },
+    {
+      name: "Lazy loading",
+      link: "https://react.dev/reference/react/lazy"
+    },
+    {
+      name: "Virtual DOM",
+      link: "https://react.dev/learn/render-and-commit"
+    },
+    {
+      name: "Reconciliation",
+      link: "https://react.dev/learn/render-and-commit#step-2-react-commits-changes-to-the-dom"
+    },
+    {
+      name: "React.memo",
+      link: "https://react.dev/reference/react/memo"
+    },
+    {
+      name: "Profiling",
+      link: "https://react.dev/reference/react/Profiler"
+    }] },
     ]
   },
   {
@@ -560,11 +1046,127 @@ const ROADMAPS = [
     desc: "From Python basics to advanced programming with OOP, async, and popular frameworks.",
     topics: 40,
     phases: [
-      { name: "Fundamentals", topics: ["Variables & types","Control flow","Functions","Error handling","File I/O","Comprehensions"] },
-      { name: "OOP & Modules", topics: ["Classes & objects","Inheritance","Dunder methods","Decorators","Context managers","Packages"] },
-      { name: "Standard Library", topics: ["itertools","collections","pathlib","datetime","json / csv","threading","asyncio"] },
-      { name: "Frameworks", topics: ["FastAPI","Django","Flask","SQLAlchemy","Pydantic"] },
-      { name: "Data & AI", topics: ["NumPy","pandas","matplotlib","scikit-learn","Jupyter notebooks"] },
+      { name: "Fundamentals", topics: [
+        {
+      name: "Variables & types",
+      link: "https://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator"
+    },
+    {
+      name: "Control flow",
+      link: "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      name: "Functions",
+      link: "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+    },
+    {
+      name: "Error handling",
+      link: "https://docs.python.org/3/tutorial/errors.html"
+    },
+    {
+      name: "File I/O",
+      link: "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files"
+    },
+    {
+      name: "Comprehensions",
+      link: "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions"
+    }] },
+      { name: "OOP & Modules", topics: [
+        {
+      name: "Classes & objects",
+      link: "https://docs.python.org/3/tutorial/classes.html"
+    },
+    {
+      name: "Inheritance",
+      link: "https://docs.python.org/3/tutorial/classes.html#inheritance"
+    },
+    {
+      name: "Dunder methods",
+      link: "https://docs.python.org/3/reference/datamodel.html#special-method-names"
+    },
+    {
+      name: "Decorators",
+      link: "https://docs.python.org/3/glossary.html#term-decorator"
+    },
+    {
+      name: "Context managers",
+      link: "https://docs.python.org/3/reference/datamodel.html#context-managers"
+    },
+    {
+      name: "Packages",
+      link: "https://docs.python.org/3/tutorial/modules.html#packages"
+    }] },
+      { name: "Standard Library", topics: [
+        {
+      name: "itertools",
+      link: "https://docs.python.org/3/library/itertools.html"
+    },
+    {
+      name: "collections",
+      link: "https://docs.python.org/3/library/collections.html"
+    },
+    {
+      name: "pathlib",
+      link: "https://docs.python.org/3/library/pathlib.html"
+    },
+    {
+      name: "datetime",
+      link: "https://docs.python.org/3/library/datetime.html"
+    },
+    {
+      name: "json / csv",
+      link: "https://docs.python.org/3/library/json.html"
+    },
+    {
+      name: "threading",
+      link: "https://docs.python.org/3/library/threading.html"
+    },
+    {
+      name: "asyncio",
+      link: "https://docs.python.org/3/library/asyncio.html"
+    }] },
+      { name: "Frameworks", topics: [
+        {
+      name: "FastAPI",
+      link: "https://fastapi.tiangolo.com/"
+    },
+    {
+      name: "Django",
+      link: "https://docs.djangoproject.com/en/stable/"
+    },
+    {
+      name: "Flask",
+      link: "https://flask.palletsprojects.com/"
+    },
+    {
+      name: "SQLAlchemy",
+      link: "https://docs.sqlalchemy.org/"
+    },
+    {
+      name: "Pydantic",
+      link: "https://docs.pydantic.dev/"
+    }] },
+      { name: "Data & AI", topics: [
+        {
+      name: "NumPy",
+      link: "https://numpy.org/doc/"
+    },
+    {
+      name: "pandas",
+      link: "https://pandas.pydata.org/docs/"
+    },
+    {
+      name: "matplotlib",
+      link: "https://matplotlib.org/stable/users/index.html"
+    },
+    {
+      name: "scikit-learn",
+      link: "https://scikit-learn.org/stable/"
+    },
+    {
+      name: "Jupyter notebooks",
+      link: "https://docs.jupyter.org/en/latest/"
+    }] },
     ]
   },
   {
@@ -579,10 +1181,90 @@ const ROADMAPS = [
     desc: "Learn TypeScript from basics to advanced type system patterns and tooling.",
     topics: 30,
     phases: [
-      { name: "Basics", topics: ["Types & interfaces","Type annotations","Union & intersection types","Enums","Literal types"] },
-      { name: "Advanced Types", topics: ["Generics","Conditional types","Mapped types","Template literals","infer keyword"] },
-      { name: "Tooling", topics: ["tsconfig.json","tsc compiler","ts-node","ESLint & Prettier","Declaration files"] },
-      { name: "Patterns", topics: ["Type narrowing","Utility types","Type predicates","Decorators","Module augmentation"] },
+      { name: "Basics", topics: [
+        {
+      name: "Types & interfaces",
+      link: "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
+    },
+    {
+      name: "Type annotations",
+      link: "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-annotations"
+    },
+    {
+      name: "Union & intersection types",
+      link: "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#union-types"
+    },
+    {
+      name: "Enums",
+      link: "https://www.typescriptlang.org/docs/handbook/enums.html"
+    },
+    {
+      name: "Literal types",
+      link: "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#literal-types"
+    }] },
+      { name: "Advanced Types", topics: [
+        {
+      name: "Generics",
+      link: "https://www.typescriptlang.org/docs/handbook/2/generics.html"
+    },
+    {
+      name: "Conditional types",
+      link: "https://www.typescriptlang.org/docs/handbook/2/conditional-types.html"
+    },
+    {
+      name: "Mapped types",
+      link: "https://www.typescriptlang.org/docs/handbook/2/mapped-types.html"
+    },
+    {
+      name: "Template literals",
+      link: "https://www.typescriptlang.org/docs/handbook/2/template-literal-types.html"
+    },
+    {
+      name: "infer keyword",
+      link: "https://www.typescriptlang.org/docs/handbook/2/conditional-types.html#inferring-within-conditional-types"
+    }] },
+      { name: "Tooling", topics: [
+        {
+      name: "tsconfig.json",
+      link: "https://www.typescriptlang.org/docs/handbook/tsconfig-json.html"
+    },
+    {
+      name: "tsc compiler",
+      link: "https://www.typescriptlang.org/docs/handbook/compiler-options.html"
+    },
+    {
+      name: "ts-node",
+      link: "https://typestrong.org/ts-node/docs/"
+    },
+    {
+      name: "ESLint & Prettier",
+      link: "https://typescript-eslint.io/docs/"
+    },
+    {
+      name: "Declaration files",
+      link: "https://www.typescriptlang.org/docs/handbook/declaration-files/introduction.html"
+    }] },
+      { name: "Patterns", topics: [
+        {
+      name: "Type narrowing",
+      link: "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
+    },
+    {
+      name: "Utility types",
+      link: "https://www.typescriptlang.org/docs/handbook/utility-types.html"
+    },
+    {
+      name: "Type predicates",
+      link: "https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates"
+    },
+    {
+      name: "Decorators",
+      link: "https://www.typescriptlang.org/docs/handbook/decorators.html"
+    },
+    {
+      name: "Module augmentation",
+      link: "https://www.typescriptlang.org/docs/handbook/declaration-merging.html#module-augmentation"
+    }] },
     ]
   },
   {
@@ -597,10 +1279,98 @@ const ROADMAPS = [
     desc: "Master SQL from basic queries to advanced performance tuning and database design.",
     topics: 28,
     phases: [
-      { name: "Basics", topics: ["SELECT queries","WHERE & filtering","ORDER BY & LIMIT","INSERT, UPDATE, DELETE","Data types"] },
-      { name: "Joins & Aggregation", topics: ["INNER JOIN","LEFT / RIGHT JOIN","GROUP BY","HAVING","Subqueries","CTEs"] },
-      { name: "Advanced", topics: ["Window functions","Indexes","Transactions","Views","Stored procedures","Triggers"] },
-      { name: "Performance", topics: ["EXPLAIN & query plans","Index optimization","Normalization","Partitioning","Caching strategies"] },
+      { name: "Basics", topics: [
+        {
+      name: "SELECT queries",
+      link: "https://www.w3schools.com/sql/sql_select.asp"
+    },
+    {
+      name: "WHERE & filtering",
+      link: "https://www.w3schools.com/sql/sql_where.asp"
+    },
+    {
+      name: "ORDER BY & LIMIT",
+      link: "https://www.w3schools.com/sql/sql_orderby.asp"
+    },
+    {
+      name: "INSERT, UPDATE, DELETE",
+      link: "https://www.w3schools.com/sql/sql_insert.asp"
+    },
+    {
+      name: "Data types",
+      link: "https://www.w3schools.com/sql/sql_datatypes.asp"
+    }] },
+      { name: "Joins & Aggregation", topics: [
+        {
+      name: "INNER JOIN",
+      link: "https://www.w3schools.com/sql/sql_join_inner.asp"
+    },
+    {
+      name: "LEFT / RIGHT JOIN",
+      link: "https://www.w3schools.com/sql/sql_join_left.asp"
+    },
+    {
+      name: "GROUP BY",
+      link: "https://www.w3schools.com/sql/sql_groupby.asp"
+    },
+    {
+      name: "HAVING",
+      link: "https://www.w3schools.com/sql/sql_having.asp"
+    },
+    {
+      name: "Subqueries",
+      link: "https://www.w3schools.com/sql/sql_subqueries.asp"
+    },
+    {
+      name: "CTEs",
+      link: "https://www.w3schools.com/sql/sql_with.asp"
+    }] },
+      { name: "Advanced", topics: [
+        {
+      name: "Window functions",
+      link: "https://www.w3schools.com/sql/sql_window_functions.asp"
+    },
+    {
+      name: "Indexes",
+      link: "https://www.w3schools.com/sql/sql_create_index.asp"
+    },
+    {
+      name: "Transactions",
+      link: "https://www.w3schools.com/sql/sql_transactions.asp"
+    },
+    {
+      name: "Views",
+      link: "https://www.w3schools.com/sql/sql_view.asp"
+    },
+    {
+      name: "Stored procedures",
+      link: "https://www.w3schools.com/sql/sql_stored_procedures.asp"
+    },
+    {
+      name: "Triggers",
+      link: "https://www.w3schools.com/sql/sql_triggers.asp"
+    }] },
+      { name: "Performance", topics: [
+         {
+      name: "EXPLAIN & query plans",
+      link: "https://www.postgresql.org/docs/current/using-explain.html"
+    },
+    {
+      name: "Index optimization",
+      link: "https://use-the-index-luke.com/"
+    },
+    {
+      name: "Normalization",
+      link: "https://www.guru99.com/database-normalization.html"
+    },
+    {
+      name: "Partitioning",
+      link: "https://www.postgresql.org/docs/current/ddl-partitioning.html"
+    },
+    {
+      name: "Caching strategies",
+      link: "https://aws.amazon.com/caching/"
+    }] },
     ]
   },
   {
@@ -615,10 +1385,90 @@ const ROADMAPS = [
     desc: "Containerize applications with Docker and learn orchestration fundamentals.",
     topics: 25,
     phases: [
-      { name: "Core Concepts", topics: ["Images vs containers","Dockerfile","docker build & run","Port mapping","Volumes"] },
-      { name: "Docker Compose", topics: ["docker-compose.yml","Multi-container apps","Networking","Environment variables","Health checks"] },
-      { name: "Registry & CI", topics: ["Docker Hub","Private registries","Tagging strategies","Build caching","Multi-stage builds"] },
-      { name: "Production", topics: ["Docker Swarm","Kubernetes intro","Security best practices","Resource limits","Monitoring"] },
+      { name: "Core Concepts", topics: [
+        {
+      name: "Images vs containers",
+      link: "https://docs.docker.com/get-started/overview/"
+    },
+    {
+      name: "Dockerfile",
+      link: "https://docs.docker.com/engine/reference/builder/"
+    },
+    {
+      name: "docker build & run",
+      link: "https://docs.docker.com/engine/reference/commandline/build/"
+    },
+    {
+      name: "Port mapping",
+      link: "https://docs.docker.com/config/containers/container-networking/"
+    },
+    {
+      name: "Volumes",
+      link: "https://docs.docker.com/storage/volumes/"
+    }] },
+      { name: "Docker Compose", topics: [
+        {
+      name: "docker-compose.yml",
+      link: "https://docs.docker.com/compose/compose-file/"
+    },
+    {
+      name: "Multi-container apps",
+      link: "https://docs.docker.com/get-started/08_using_compose/"
+    },
+    {
+      name: "Networking",
+      link: "https://docs.docker.com/compose/networking/"
+    },
+    {
+      name: "Environment variables",
+      link: "https://docs.docker.com/compose/environment-variables/"
+    },
+    {
+      name: "Health checks",
+      link: "https://docs.docker.com/compose/compose-file/compose-file-v3/#healthcheck"
+    }] },
+      { name: "Registry & CI", topics: [
+        {
+      name: "Docker Hub",
+      link: "https://docs.docker.com/docker-hub/"
+    },
+    {
+      name: "Private registries",
+      link: "https://docs.docker.com/registry/"
+    },
+    {
+      name: "Tagging strategies",
+      link: "https://docs.docker.com/engine/reference/commandline/tag/"
+    },
+    {
+      name: "Build caching",
+      link: "https://docs.docker.com/build/cache/"
+    },
+    {
+      name: "Multi-stage builds",
+      link: "https://docs.docker.com/build/building/multi-stage/"
+    }] },
+      { name: "Production", topics: [
+        {
+      name: "Docker Swarm",
+      link: "https://docs.docker.com/engine/swarm/"
+    },
+    {
+      name: "Kubernetes intro",
+      link: "https://kubernetes.io/docs/concepts/overview/"
+    },
+    {
+      name: "Security best practices",
+      link: "https://docs.docker.com/engine/security/"
+    },
+    {
+      name: "Resource limits",
+      link: "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/"
+    },
+    {
+      name: "Monitoring",
+      link: "https://kubernetes.io/docs/tasks/debug/debug-cluster/resource-usage-monitoring/"
+    }] },
     ]
   },
   {
@@ -633,11 +1483,111 @@ const ROADMAPS = [
     desc: "Build AI-powered applications using LLMs, embeddings, RAG and modern AI tooling.",
     topics: 35,
     phases: [
-      { name: "AI Fundamentals", topics: ["ML basics","Neural networks intro","Transformer architecture","Tokenization","Embeddings"] },
-      { name: "LLMs & Prompting", topics: ["LLM APIs (OpenAI, Anthropic)","Prompt engineering","Few-shot learning","Chain of thought","Structured outputs"] },
-      { name: "RAG & Vector DBs", topics: ["Retrieval Augmented Generation","Vector databases","Chunking strategies","Semantic search","Reranking"] },
-      { name: "Frameworks", topics: ["LangChain","LlamaIndex","Vercel AI SDK","Embeddings pipelines","Fine-tuning basics"] },
-      { name: "Production AI", topics: ["Evaluation & evals","Observability (LangSmith)","Cost optimization","Safety & guardrails","Deployment patterns"] },
+      { name: "AI Fundamentals", topics: [
+        {
+      name: "ML basics",
+      link: "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      name: "Neural networks intro",
+      link: "https://www.ibm.com/topics/neural-networks"
+    },
+    {
+      name: "Transformer architecture",
+      link: "https://jalammar.github.io/illustrated-transformer/"
+    },
+    {
+      name: "Tokenization",
+      link: "https://huggingface.co/docs/transformers/tokenizer_summary"
+    },
+    {
+      name: "Embeddings",
+      link: "https://platform.openai.com/docs/guides/embeddings"
+    }] },
+      { name: "LLMs & Prompting", topics: [
+        {
+      name: "LLM APIs (OpenAI, Anthropic)",
+      link: "https://platform.openai.com/docs/introduction"
+    },
+    {
+      name: "Prompt engineering",
+      link: "https://www.promptingguide.ai/"
+    },
+    {
+      name: "Few-shot learning",
+      link: "https://www.promptingguide.ai/techniques/fewshot"
+    },
+    {
+      name: "Chain of thought",
+      link: "https://www.promptingguide.ai/techniques/cot"
+    },
+    {
+      name: "Structured outputs",
+      link: "https://platform.openai.com/docs/guides/structured-outputs"
+    }] },
+      { name: "RAG & Vector DBs", topics: [
+        {
+      name: "Retrieval Augmented Generation",
+      link: "https://www.pinecone.io/learn/retrieval-augmented-generation/"
+    },
+    {
+      name: "Vector databases",
+      link: "https://www.pinecone.io/learn/vector-database/"
+    },
+    {
+      name: "Chunking strategies",
+      link: "https://www.pinecone.io/learn/chunking-strategies/"
+    },
+    {
+      name: "Semantic search",
+      link: "https://www.pinecone.io/learn/semantic-search/"
+    },
+    {
+      name: "Reranking",
+      link: "https://www.pinecone.io/learn/what-is-reranking/"
+    }] },
+      { name: "Frameworks", topics: [
+        {
+      name: "LangChain",
+      link: "https://docs.langchain.com/"
+    },
+    {
+      name: "LlamaIndex",
+      link: "https://docs.llamaindex.ai/"
+    },
+    {
+      name: "Vercel AI SDK",
+      link: "https://sdk.vercel.ai/docs"
+    },
+    {
+      name: "Embeddings pipelines",
+      link: "https://www.pinecone.io/learn/series/vector-databases-in-production-for-busy-engineers/"
+    },
+    {
+      name: "Fine-tuning basics",
+      link: "https://platform.openai.com/docs/guides/fine-tuning"
+    }] },
+      { name: "Production AI", topics: [
+        {
+      name: "Evaluation & evals",
+      link: "https://platform.openai.com/docs/guides/evals"
+    },
+    {
+      name: "Observability (LangSmith)",
+      link: "https://docs.smith.langchain.com/"
+    },
+    {
+      name: "Cost optimization",
+      link: "https://platform.openai.com/docs/guides/production-best-practices"
+    },
+    {
+      name: "Safety & guardrails",
+      link: "https://platform.openai.com/docs/guides/safety-best-practices"
+    },
+    {
+      name: "Deployment patterns",
+      link: "https://www.pinecone.io/learn/series/vector-databases-in-production-for-busy-engineers/"
+    }] },
     ]
   },
 ];
@@ -646,8 +1596,18 @@ const TABS = ["All", "Role-based", "Skill-based"];
 
 function TopicItem({ topic, state, onToggle }) {
   const displayName = typeof topic === "string" ? topic : topic.name;
+  const link = typeof topic === "string" ? null : topic.link; 
   return (
-    <div className={`topic ${state || ""}`} onClick={() => onToggle("done")}>
+    <div
+  className={`topic ${state || ""}`}
+  onClick={() => {
+    if (link) {
+      window.open(link, "_blank");
+    } else {
+      onToggle("done");
+    }
+  }}
+>
       <div className="topic-check">
         {state === "done" && "✓"}
         {state === "in-progress" && "~"}
@@ -836,8 +1796,8 @@ export default function App() {
       </nav>
 
       <section className="hero">
-        <div className="hero-badge"><div className="hero-badge-dot"></div>Community-driven & open source</div>
-        <h1>Developer Learning<br />Roadmaps</h1>
+        
+        <h1>Code<br />Roadmaps</h1>
         <p className="hero-sub">
           Structured learning paths to help you grow as a developer. Pick a roadmap, track your progress, and level up your skills step by step.
         </p>
@@ -845,13 +1805,7 @@ export default function App() {
           <button className="btn-primary" onClick={() => document.getElementById("roadmaps")?.scrollIntoView({ behavior: "smooth" })}>
             Browse Roadmaps →
           </button>
-          <button className="btn-outline">View on GitHub</button>
-        </div>
-        <div className="hero-stats">
-          <div className="stat"><div className="stat-num">50+</div><div className="stat-label">Roadmaps</div></div>
-          <div className="stat"><div className="stat-num">2.8M+</div><div className="stat-label">Learners</div></div>
-          <div className="stat"><div className="stat-num">349K</div><div className="stat-label">GitHub Stars</div></div>
-          <div className="stat"><div className="stat-num">45K</div><div className="stat-label">Discord Members</div></div>
+          
         </div>
       </section>
 
